@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter5_hm1/core/di/service_locator.dart';
-import 'package:flutter5_hm1/news/ui/page/news_page.dart';
+import 'package:flutter5_hm1/navigation/main_page.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -19,7 +19,7 @@ class MyApp extends StatelessWidget {
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.blue),
       ),
-      home: const NewsPage(),
+      home: const MainPage(),
     );
   }
 }
